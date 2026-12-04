@@ -185,6 +185,34 @@ Aquí guardo todo lo que hice en la materia de **Minería de Datos** 💻✨: ta
 
 ---
 
+## 🪄 Cómo reproducir los notebooks
+
+**1. 🌸 Clona el repo**
+
+```bash
+git clone https://github.com/KamiChips/Data-Mining.git
+cd Data-Mining
+```
+
+**2. 💜 Instala las librerías** (necesitas Python 3)
+
+```bash
+pip install pandas numpy matplotlib scikit-learn mlxtend networkx scipy jupyter
+```
+
+**3. 💗 Abre Jupyter**
+
+```bash
+jupyter notebook
+```
+
+**4. 🎀 Corre el notebook que quieras**, de arriba hacia abajo con *Kernel → Restart & Run All*.
+
+> [!TIP]
+> 💡 Abre cada notebook desde su propia carpeta. Los CSV y JSON se leen con rutas relativas (por ejemplo `vuelos_10k.csv` está junto a `vuelos.ipynb`). Algunos notebooks del Parcial 1 descargan el dataset del Titanic desde internet, así que necesitas conexión.
+
+---
+
 ## 🌺 Autora
 
 <div align="center">
